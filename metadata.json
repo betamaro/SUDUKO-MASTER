@@ -1,0 +1,6 @@
+{
+  "name": "Sudoku Master",
+  "description": "An elegant, polished, and challenging offline-friendly Sudoku game featuring local save states, interactive hints, dark 'Nebula Space' aesthetic, and advanced performance statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
